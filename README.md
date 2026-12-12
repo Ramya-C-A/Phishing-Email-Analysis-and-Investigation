@@ -23,9 +23,6 @@ Inspection of the raw `.eml` artifact revealed multiple indicators of spoofing a
 
 ---
 
-
----
-
 ## 4.1 Sender Address and Spoofing Analysis
 
 The sender-related email headers were examined to identify possible email spoofing.
