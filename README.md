@@ -144,6 +144,30 @@ The email should be treated as suspicious and reported to the appropriate securi
 
 ---
 
+### 4.6 Online Email Header Analyzer
+
+**Tool Used:** MXToolbox Email Header Analyzer
+
+**Purpose:** To examine the email headers and review sender authentication information.
+
+**Observed Results in the Original Email:**
+- SPF: Fail
+- DKIM: None
+- DMARC: Fail
+
+**Additional Header Indicators:**
+- Different From and Return-Path domains.
+- Suspicious Reply-To address.
+- Reported originating IP: 192.0.2.145.
+
+**Conclusion:**
+
+The email contains multiple indicators of possible sender spoofing and phishing.
+
+**Evidence:** `screenshots/email-header-analysis.png`
+
+Note: The authentication values above are from the supplied email sample. Update this section with the actual independent analyzer findings after performing the online analysis.
+
 
 ---
 
